@@ -1,6 +1,7 @@
 package com.example.ui.components
 
 import android.content.Intent
+import android.net.Uri
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -17,6 +18,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ContentCopy
+import androidx.compose.material.icons.filled.LocalCafe
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Verified
 import androidx.compose.material3.Button
@@ -222,6 +224,26 @@ fun GitHubDocsSheet(
               color = MaterialTheme.colorScheme.onSurfaceVariant,
               modifier = Modifier.padding(14.dp),
             )
+          }
+
+          OutlinedButton(
+            onClick = {
+              val intent =
+                Intent(
+                  Intent.ACTION_VIEW,
+                  Uri.parse("https://buymeacoffee.com/thisarakavinda"),
+                )
+              context.startActivity(intent)
+            },
+            modifier = Modifier.fillMaxWidth().testTag("buy_me_a_coffee_button"),
+          ) {
+            Icon(
+              imageVector = Icons.Filled.LocalCafe,
+              contentDescription = "Buy Me a Coffee",
+              modifier = Modifier.size(18.dp),
+            )
+            Spacer(modifier = Modifier.size(8.dp))
+            Text("Support Creator • Buy Me a Coffee")
           }
         }
       }

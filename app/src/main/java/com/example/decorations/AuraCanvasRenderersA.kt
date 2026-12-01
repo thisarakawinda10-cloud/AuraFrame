@@ -180,7 +180,7 @@ private fun DrawScope.drawSakuraDrift(
     val orbitR = r * (1.13f + 0.05f * (i % 2)) + wobble
     val px = center.x + cos(baseAngle) * orbitR
     val py = center.y + sin(baseAngle) * orbitR
-    val petalSize = r * (0.09f + 0.025f * (i % 3)) * intensity
+    val petalSize = r * (0.11f + 0.025f * (i % 3)) * intensity
     val spin = phase * 360f * 2f + i * 52f
 
     rotate(degrees = spin, pivot = Offset(px, py)) {
@@ -237,10 +237,15 @@ private fun DrawScope.drawSolarFlare(
     path = path,
     brush =
       Brush.radialGradient(
-        colors = listOf(secondary, primary, tertiary.copy(alpha = 0.25f), Color.Transparent),
+        0.0f to Color.Transparent,
+        0.74f to Color.Transparent,
+        0.86f to primary.copy(alpha = 0.72f * intensity),
+        0.95f to secondary.copy(alpha = 0.55f * intensity),
+        1.0f to Color.Transparent,
         center = center,
         radius = r * 1.38f,
       ),
+    style = Stroke(width = r * 0.16f * thickness),
   )
 
   drawCircle(

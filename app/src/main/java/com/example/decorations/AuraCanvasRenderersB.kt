@@ -168,12 +168,16 @@ private fun DrawScope.drawVoidEclipse(
     )
   }
 
-  // Deep void accretion corona
+  // Deep void accretion corona (ring-only so avatar stays clear)
   drawCircle(
     brush = Brush.radialGradient(
-      listOf(Color.Black.copy(alpha = 0.85f), primary.copy(alpha = 0.55f * intensity), Color.Transparent),
-      center,
-      r * 1.32f,
+      0.0f to Color.Transparent,
+      0.72f to Color.Transparent,
+      0.83f to primary.copy(alpha = 0.65f * intensity),
+      0.92f to secondary.copy(alpha = 0.45f * intensity),
+      1.0f to Color.Transparent,
+      center = center,
+      radius = r * 1.32f,
     ),
     radius = r * 1.32f,
   )

@@ -3,10 +3,19 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.x-7F52FF.svg)](https://kotlinlang.org)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4.svg)](https://developer.android.com/jetpack/compose)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Support-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/thisarakavinda)
 
 **AuraFrame** is a **100% original, copyright-free** collection of **20 animated chat profile avatar decorations and banner effects** (Discord-inspired) built purely with **Jetpack Compose `Canvas`**, trigonometry, and Material 3 shaders.
 
 No proprietary sprites, no copyrighted assets, and no external Lottie/GIF files — every ring, petal, plasma arc, snowflake, lightning bolt, and equalizer bar is procedurally rendered at 60 FPS in pure Kotlin.
+
+---
+
+## Screenshots
+
+| Live Profile Preview & #01–#02 | Animations #03–#10 | Animations #09–#16 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/preview_1.png" width="250" alt="AuraFrame Live Profile Preview" /> | <img src="docs/screenshots/preview_2.png" width="250" alt="AuraFrame Animations 3 to 10" /> | <img src="docs/screenshots/preview_3.png" width="250" alt="AuraFrame Animations 9 to 16" /> |
 
 ---
 
@@ -120,3 +129,12 @@ AuraAvatarFrame(
 ## Copyright & License
 
 All code, math-driven animations, and bundled assets in this repository are **100% original** and released under the **MIT License** (`Copyright (c) 2026 thisarakawinda10-cloud`). See [LICENSE](LICENSE) for full details — you are free to use, modify, publish, and distribute them in personal or commercial GitHub projects without restriction.
+
+---
+
+## Support the Project
+
+If you enjoy **AuraFrame** or use these animations in your own app, feel free to support my open-source work:
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-thisarakavinda-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/thisarakavinda)
+
