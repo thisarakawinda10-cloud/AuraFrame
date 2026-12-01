@@ -1,0 +1,6 @@
+{
+  "name": "AuraFrame",
+  "description": "20 original, copyright-free Discord-style animated profile avatar decorations built with Jetpack Compose Canvas, ready for GitHub with MIT License and README.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

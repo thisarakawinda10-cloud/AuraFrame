@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AuraFrame</string>
+    <string name="studio_tagline">20 Original Procedural Profile Decorations</string>
+    <string name="cd_avatar_preview">User profile avatar preview</string>
+    <string name="cd_open_github_docs">Open GitHub README and MIT License</string>
+    <string name="cd_pick_photo">Pick custom avatar photo from gallery</string>
+    <string name="cd_copy_code">Copy Compose snippet to clipboard</string>
+    <string name="cd_share_code">Share Compose snippet</string>
+    <string name="cd_customize_animation">Customize animation parameters</string>
+    <string name="cd_randomize">Randomize animation preset</string>
+</resources>
