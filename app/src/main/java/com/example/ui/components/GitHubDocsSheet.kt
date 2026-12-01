@@ -231,7 +231,7 @@ fun GitHubDocsSheet(
 
 private const val MIT_LICENSE_PREVIEW = """MIT License
 
-Copyright (c) 2026 AuraFrame Contributors
+Copyright (c) 2026 thisarakawinda10-cloud
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

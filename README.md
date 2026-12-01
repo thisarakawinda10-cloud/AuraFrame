@@ -4,7 +4,7 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.x-7F52FF.svg)](https://kotlinlang.org)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4.svg)](https://developer.android.com/jetpack/compose)
 
-**AuraFrame** is a **100% original, copyright-free** collection of **20 animated Discord-style profile avatar decorations and profile banner effects** built purely with **Jetpack Compose `Canvas`**, trigonometry, and Material 3 shaders.
+**AuraFrame** is a **100% original, copyright-free** collection of **20 animated chat profile avatar decorations and banner effects** (Discord-inspired) built purely with **Jetpack Compose `Canvas`**, trigonometry, and Material 3 shaders.
 
 No proprietary sprites, no copyrighted assets, and no external Lottie/GIF files — every ring, petal, plasma arc, snowflake, lightning bolt, and equalizer bar is procedurally rendered at 60 FPS in pure Kotlin.
 
@@ -107,7 +107,7 @@ AuraAvatarFrame(
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/AuraFrame.git
+   git clone https://github.com/thisarakawinda10-cloud/AuraFrame.git
    ```
 2. Open in **Android Studio** (or build via Gradle):
    ```bash
@@ -119,4 +119,4 @@ AuraAvatarFrame(
 
 ## Copyright & License
 
-All code, math-driven animations, and bundled assets in this repository are **100% original** and released under the **MIT License**. See [LICENSE](LICENSE) for full details — you are free to use, modify, publish, and distribute them in personal or commercial GitHub projects without restriction.
+All code, math-driven animations, and bundled assets in this repository are **100% original** and released under the **MIT License** (`Copyright (c) 2026 thisarakawinda10-cloud`). See [LICENSE](LICENSE) for full details — you are free to use, modify, publish, and distribute them in personal or commercial GitHub projects without restriction.
